@@ -62,7 +62,7 @@ h3{font-size:21px;line-height:1.38;letter-spacing:-.052em;font-weight:800}
 /* Preparation: one consistent editorial poster component. */
 .prepare .section-title{margin-bottom:38px}
 .prepare-item{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);margin-top:25px}
-.prepare-item:first-of-type{margin-top:0}
+.section-title+.prepare-item{margin-top:0}
 .prepare-poster{background:var(--red);color:var(--paper);min-height:clamp(169px,46cqw,230px);padding:22px 19px 23px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
 .prepare-poster .prepare-label{font-size:12px;font-weight:750;line-height:1.35;color:var(--paper)}
 .prepare-poster .poster-title{color:var(--key-ivory);font-family:var(--display);font-size:clamp(31px,10.8cqw,54px);line-height:.99;letter-spacing:-.038em;font-weight:700;-webkit-text-stroke:.012em currentColor;margin-left:-.02em}
@@ -70,8 +70,13 @@ h3{font-size:21px;line-height:1.38;letter-spacing:-.052em;font-weight:800}
 .prepare-content{padding:24px 20px 25px}
 .prepare-content h3{font-size:20px;line-height:1.4;letter-spacing:-.055em}
 .prepare-content p{margin-top:13px;color:#55555a;font-size:15px;line-height:1.75}
-.cta{display:flex;justify-content:space-between;align-items:center;border:0;border-radius:5px;padding:14px 15px;background:var(--ink);color:white;font-weight:750;font-size:15px;width:100%;margin-top:22px;min-height:52px;transition:filter .15s,transform .15s}
-.cta.red{background:var(--red)}.cta:active{transform:scale(.99);filter:brightness(.92)}
+.prepare-link{display:block;cursor:pointer;text-decoration:none;transition:border-color .15s,background .15s}
+.prepare-action{display:inline-flex;align-items:center;gap:7px;margin-top:22px;color:var(--red);font-size:15px;font-weight:750;line-height:1.6}
+.prepare-action-label{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.prepare-action .arrow{font-size:17px}
+.prepare-link:focus-visible{outline:3px solid #1877cd;outline-offset:4px}
+@media(hover:hover){.prepare-link:hover{border-color:var(--red)}.prepare-link:hover .prepare-action-label{text-decoration-thickness:2px}}
+.prepare-link:active{background:#fff5e9}
 .arrow{font-family:Arial,sans-serif;font-size:20px;line-height:1}
 /* Date & calendar */
 .schedule-title{text-align:center}
@@ -282,7 +287,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <p class="eyebrow">Before the workshop</p>
   <h2 class="section-title" id="prepare-title">워크샵 전,<br>함께 준비해 주세요.</h2>
 
-  <article class="prepare-item">
+  <a class="prepare-item prepare-link" href="https://buly.kr/8IzGTDJ" target="_blank" rel="noopener noreferrer" aria-label="내 운세 알아보기 (새 창에서 열기)">
     <div class="prepare-poster">
       <span class="prepare-label">신년 운세 · 꽁양꽁양</span>
       <div class="poster-title" aria-hidden="true"><span>NEW YEAR</span><span>FORTUNE.</span></div>
@@ -290,11 +295,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="prepare-content">
       <h3>올해의 운세와 찰떡궁합</h3>
       <p>올해의 회사생활 운세부터 워크샵 찰떡궁합까지! 나의 신년 운세를 확인해 보세요. 운세 결과를 반영해 워크샵 조가 편성됩니다.</p>
-      <a class="cta red" href="https://buly.kr/8IzGTDJ" target="_blank" rel="noopener noreferrer">내 운세 알아보기 <span class="arrow" aria-hidden="true">↗</span></a>
+      <span class="prepare-action"><span class="prepare-action-label">내 운세 알아보기</span><span class="arrow" aria-hidden="true">↗</span></span>
     </div>
-  </article>
+  </a>
 
-  <article class="prepare-item">
+  <a class="prepare-item prepare-link" href="https://forms.cloud.microsoft/r/0WxQwKPNrW" target="_blank" rel="noopener noreferrer" aria-label="설문 참여하기 (새 창에서 열기)">
     <div class="prepare-poster">
       <span class="prepare-label">사전 설문</span>
       <div class="poster-title" aria-hidden="true"><span>LET'S</span><span>TALK.</span></div>
@@ -302,9 +307,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="prepare-content">
       <h3>리더에게 바라는 점,<br>그리고 내 동료를 칭찬합니다.</h3>
       <p>업무와 조직문화에서 개선되었으면 하는 점을 자유롭게 남겨 주세요. 제시한 주제에 맞는 동료 추천도 잊지 마세요.</p>
-      <a class="cta red" href="https://forms.cloud.microsoft/r/0WxQwKPNrW" target="_blank" rel="noopener noreferrer">설문 참여하기 <span class="arrow" aria-hidden="true">↗</span></a>
+      <span class="prepare-action"><span class="prepare-action-label">설문 참여하기</span><span class="arrow" aria-hidden="true">↗</span></span>
     </div>
-  </article>
+  </a>
 
   <article class="prepare-item">
     <div class="prepare-poster">
